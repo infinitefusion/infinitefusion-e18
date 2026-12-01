@@ -20,6 +20,7 @@ mkdir -p "$OUTPUT_FOLDER"
 FOLDERS=("Audio" "Data" "Fonts" "Graphics")
 FILES=(
     ".nomedia"
+    ".gitignore"
     "Credits.txt"
     "Game.ini"
     "InfiniteFusion.exe"
