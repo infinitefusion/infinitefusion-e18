@@ -435,7 +435,7 @@ class PokemonPokedexInfo_Scene
     possibleCustomEntries = getCustomDexEntry(pif_sprite)
     if possibleCustomEntries && possibleCustomEntries.length > 0
       customEntry = possibleCustomEntries.sample
-      customEntry[0] = customEntry[0].gsub(Settings::CUSTOM_ENTRIES_NAME_PLACEHOLDER, species_data.name)
+      customEntry[0] = customEntry[0].to_s.force_encoding("UTF-8").gsub(Settings::CUSTOM_ENTRIES_NAME_PLACEHOLDER, species_data.name)
     end
     return customEntry
   end

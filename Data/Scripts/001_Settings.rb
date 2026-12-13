@@ -5,11 +5,11 @@
 #==============================================================================#
 module Settings
   # The version of your game. It has to adhere to the MAJOR.MINOR.PATCH format.
-  GAME_VERSION_NUMBER = "6.9.4"
-  LATEST_GAME_RELEASE = "6.9.4"
+  GAME_VERSION_NUMBER = "6.9.5"
+  LATEST_GAME_RELEASE = "6.9.5"
 
-  HOENN_VERSION_NUMBER = "1.3.3"
-  HOENN_LATEST_GAME_RELEASE = "1.3.3"
+  HOENN_VERSION_NUMBER = "1.3.4"
+  HOENN_LATEST_GAME_RELEASE = "1.3.4"
 
   SNOW_DAY = true
 
