@@ -103,6 +103,7 @@ class PokeBattle_Battler
   end
 
   def pbInitEffects(batonPass)
+    @effects[PBEffects::StanceSwap] = false
     if batonPass
       # These effects are passed on if Baton Pass is used, but they need to be
       # reapplied
@@ -298,6 +299,10 @@ class PokeBattle_Battler
       @spdef        = @pokemon.spdef
       @speed        = @pokemon.speed
       @attack, @defense = @defense, @attack if @effects[PBEffects::PowerTrick]
+      if @effects[PBEffects::StanceSwap]
+        @attack, @defense = @defense, @attack
+        @spatk, @spdef = @spdef, @spatk
+      end
       if fullChange
         @type1      = @pokemon.type1
         @type2      = @pokemon.type2

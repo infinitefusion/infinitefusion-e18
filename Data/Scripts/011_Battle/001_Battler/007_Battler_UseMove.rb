@@ -576,9 +576,9 @@ class PokeBattle_Battler
   end
 
   def stanceChangeEffect(user, attacking = false)
-    inSwordForm = user.effects[PBEffects::PowerTrick]
+    inSwordForm = user.effects[PBEffects::StanceSwap]
     if !inSwordForm && attacking
-      user.effects[PBEffects::PowerTrick] = true
+      user.effects[PBEffects::StanceSwap] = true
       user.attack, user.defense = user.defense, user.attack
       user.spatk, user.spdef = user.spdef, user.spatk
 
@@ -587,7 +587,7 @@ class PokeBattle_Battler
 
       @battle.pbDisplay(_INTL("{1} changed to Sword Mode!", pbThis))
     elsif inSwordForm && !attacking
-      user.effects[PBEffects::PowerTrick] = false
+      user.effects[PBEffects::StanceSwap] = false
       user.attack, user.defense = user.defense, user.attack
       user.spatk, user.spdef = user.spdef, user.spatk
 
